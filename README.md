@@ -12,3 +12,6 @@ Você pode realizar a busca pelo nome do “selo ou Certificação” e também 
 Tecnologias Usadas
 VS CODE
 ⛓️‍💥 ## Neste trabalho, aprendemos a desenvolver um código fonte de: 🪛 HTML5:** Para a estrutura da lista. 🪛 CSS3:** Para as cores e alinhamento simples. 🪛 JavaScript:** Para criar o sistema de busca de selos
+
+
+.
